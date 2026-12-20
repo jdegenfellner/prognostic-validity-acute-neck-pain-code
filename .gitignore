@@ -5,3 +5,21 @@ Rplots.pdf
 results/
 longneckPetra.xlsx
 *.xlsx
+# Local analysis inputs, intermediate data and generated tables
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.sav
+*.dta
+*.rds
+*.RDS
+*.rda
+*.RData
+*.parquet
+*.zip
+*.docx
+*.pdf
+.Rproj.user/
+data/
+output/
